@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Exo 2', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Ensure sidebar is visible on desktop */
+@media (min-width: 1024px) {
+  aside.sidebar-desktop {
+    transform: translateX(0) !important;
+  }
+}
+
+/* Leaflet map fixes */
+.leaflet-container {
+  z-index: 1;
+}
+
+/* Custom scrollbar for sidebar */
+nav::-webkit-scrollbar {
+  width: 6px;
+}
+
+nav::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+nav::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+nav::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
